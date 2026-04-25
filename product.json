@@ -1,0 +1,25 @@
+{
+  "name": "SVG Optimizer Pro",
+  "slug": "svg-optimizer-pro",
+  "tagline": "Compress and optimize SVG files instantly with precision controls",
+  "version": "1.0.0",
+  "description": "Advanced SVG optimization tool that reduces file size while preserving quality. Features precision control, batch processing, and visual comparison.",
+  "price": 19,
+  "currency": "USD",
+  "category": "developer-tools",
+  "status": "ready_to_deploy",
+  "payment_provider": "polar",
+  "checkout_url": "https://buy.polar.sh/polar_cl_vmByVwBRGJgDxR2YqUpogZRoO67LYsjH5AoTU4UiGcV",
+  "polar_product_id": "7e02e660-3ca0-48d9-9aa0-383f38f23b0c",
+  "features": [
+    "Smart SVG compression",
+    "Precision level control",
+    "Batch processing",
+    "Before/after comparison",
+    "CSS class preservation",
+    "Path simplification",
+    "Metadata removal",
+    "ViewBox optimization"
+  ],
+  "tech_stack": "Vanilla HTML + Tailwind CDN"
+}
